@@ -33,13 +33,13 @@
 
 stdenv.mkDerivation {
   pname = "tg_owt";
-  version = "0-unstable-2026-11-22";
+  version = "0-unstable-2026-12-07";
 
   src = fetchFromGitHub {
     owner = "desktop-app";
     repo = "tg_owt";
-    rev = "a9d098a8f126dff818889d56f4241d7d2aaac9c1";
-    hash = "sha256-SVVhnwZzv3yVh2GHwAog7Jgw59jCqekPHHsrCd2O/Nk=";
+    rev = "2567fb2cec34554d5a34b60ab81314d808e285a6";
+    hash = "sha256-HoUNvy8fH4vKpx+wpCHiv6HVxY+W/erTh5dq44H0h7s=";
     fetchSubmodules = true;
   };
 
