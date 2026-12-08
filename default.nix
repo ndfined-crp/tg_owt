@@ -38,8 +38,8 @@ stdenv.mkDerivation {
   src = fetchFromGitHub {
     owner = "desktop-app";
     repo = "tg_owt";
-    rev = "2567fb2cec34554d5a34b60ab81314d808e285a6";
-    hash = "sha256-HoUNvy8fH4vKpx+wpCHiv6HVxY+W/erTh5dq44H0h7s=";
+    rev = "8d2bb7cdd798a327f224c8410e0e14c249766f50";
+    hash = "sha256-ToEm0KoGZ57AvD/16U8cYvbSQwgIqAqWG+DUnFi1fT8=";
     fetchSubmodules = true;
   };
 
