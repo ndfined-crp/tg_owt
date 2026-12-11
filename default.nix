@@ -23,6 +23,7 @@
   libxi,
   glib,
   abseil-cpp,
+  dav1d,
   pipewire,
   libgbm,
   libdrm,
@@ -32,13 +33,13 @@
 }:
 stdenv.mkDerivation {
   pname = "tg_owt";
-  version = "0-unstable-2026-12-08";
+  version = "0-unstable-2026-12-09";
 
   src = fetchFromGitHub {
     owner = "desktop-app";
     repo = "tg_owt";
-    rev = "3c0cd50d09e268004a9b83702692760da415e3e4";
-    hash = "sha256-WNsLYoPaAo9H8EjHl3Hi4RKalSKZl+JbTytlAJkKMqk=";
+    rev = "b0f60203a4348eb4062346a18276170a499f9234";
+    hash = "sha256-5Br3actWZQGU/CRjB41oi7piGkJpUqspjk3Rrw73FjY=";
     fetchSubmodules = true;
   };
 
@@ -75,6 +76,7 @@ stdenv.mkDerivation {
       crc32c
       libvpx
       abseil-cpp
+      dav1d
     ]
     ++ lib.optionals stdenv.hostPlatform.isLinux [
       libx11
