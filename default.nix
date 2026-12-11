@@ -101,7 +101,7 @@ stdenv.mkDerivation {
     description = "Fork of Google's webrtc library for telegram-desktop";
     homepage = "https://github.com/desktop-app/tg_owt";
     license = lib.licenses.bsd3;
-    maintainers = with lib.maintainers; [oxalica];
+    maintainers = with lib.maintainers; [fractal-l];
     platforms = lib.platforms.linux ++ ["aarch64-darwin"];
   };
 }
